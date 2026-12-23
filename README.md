@@ -26,6 +26,17 @@ vacation clear
 
 Trips are stored in `~/.vacation_planner/trips.json`.
 
+## Web UI
+
+```powershell
+vacation-web
+```
+Or directly:
+```powershell
+streamlit run src\vacation_planner\app.py
+```
+Then open **http://localhost:8501** in your browser. The web UI shares the same data file as the CLI.
+
 ## Development
 
 ```powershell
