@@ -1,6 +1,9 @@
 # Vacation Planner
 
-A small CLI tool to plan and manage your vacations.
+A small CLI + web app to plan and manage vacations, powered by OpenCode agents.
+
+> **New machine / full rebuild guide:** see [`docs/SETUP.md`](docs/SETUP.md) for
+> step-by-step instructions (includes how to install and use the agent files).
 
 ## Setup
 

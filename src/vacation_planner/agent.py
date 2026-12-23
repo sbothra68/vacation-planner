@@ -8,7 +8,9 @@ import subprocess
 from dataclasses import dataclass
 from pathlib import Path
 
-DEFAULT_AGENT_DIR = Path.home() / "pyprojects"
+# Default to the current working directory so repo-local `.opencode/agents/` are found.
+# Override with VACATION_AGENT_DIR if your agents live elsewhere.
+DEFAULT_AGENT_DIR = Path.cwd()
 DEFAULT_AGENT = "vacation-planner"
 
 
