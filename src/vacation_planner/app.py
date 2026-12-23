@@ -8,8 +8,12 @@ from pathlib import Path
 
 import streamlit as st
 
-from .models import Trip
-from .storage import load_trips, save_trips
+try:  # imported as part of the package (e.g. `vacation-web`)
+    from .models import Trip
+    from .storage import load_trips, save_trips
+except ImportError:  # run directly: `streamlit run src/vacation_planner/app.py`
+    from models import Trip
+    from storage import load_trips, save_trips
 
 
 def main() -> None:
