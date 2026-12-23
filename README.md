@@ -37,6 +37,17 @@ streamlit run src\vacation_planner\app.py
 ```
 Then open **http://localhost:8501** in your browser. The web UI shares the same data file as the CLI.
 
+### Agent-powered planning
+The **"Plan with vacation-planner agent"** form calls your local OpenCode agent
+defined in `~/.pyprojects/.opencode/agents/vacation-planner.md` via:
+```powershell
+opencode run --agent vacation-planner --format json --auto "<your trip details>"
+```
+It runs in `~/pyprojects` by default so the agent and its `vacation-flights`,
+`vacation-lodging`, and `vacation-activities` subagents are found. Override with
+`VACATION_AGENT_DIR` or `VACATION_AGENT_NAME` environment variables.
+Generated plans are saved to `~/.vacation_planner/plans/`.
+
 ## Development
 
 ```powershell
