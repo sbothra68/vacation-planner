@@ -5,7 +5,10 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
-from .models import Trip
+try:  # imported as part of the package
+    from .models import Trip
+except ImportError:  # run directly as scripts
+    from models import Trip
 
 DEFAULT_PATH = Path.home() / ".vacation_planner" / "trips.json"
 
